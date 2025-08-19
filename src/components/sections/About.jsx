@@ -1,95 +1,72 @@
 import { RevealOnScroll } from "../RevealOnScroll";
 
 export const About = () => {
+  return (
+    <section
+      id="about"
+      className="min-h-screen flex items-center justify-center py-20 bg-gradient-to-br from-orange-500 via-yellow-400 to-orange-700"
+    >
+      <RevealOnScroll>
+        <div className="max-w-6xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-2 gap-16 items-center text-yellow-100">
+         
+        
+          <div>
+            <h2 className="text-4xl font-extrabold mb-6 from-white-300 to-red-600 bg-clip-text leading-tight drop-shadow-lg">
+              About the Astrologer
+            </h2>
 
-
-    const frontendSkills = [ "React" , "TypeScript" , "TailwindCSS"] ;
-     const backendSkills = [ "Express" , "NodeJS" , "Java" , "MongoDB"] ;
-
-
-
-    return <section id="about"  className=" min-h-screen flex items-center justify-center py-20">
-        <RevealOnScroll>
-        <div className="max-w-3xl mx-auto px-4" >
-            <h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent text-center">About Me</h2>
-        <div className="rounded-xl p-8 border-white/10 border hover:-translate-y-1 transition-all">
-            <p className="text-grey-300 mb-6">Dynamic software engineer with full-stack expertise, blending freelance
-             consulting and corporate experience to deliver impactful web solutions.
+            <p className="text-yellow-100 text-lg mb-6 drop-shadow-md">
+              With over 20 years of dedicated practice in Vedic astrology, numerology, and horoscope reading, I guide clients toward clarity and empowerment.
+              My mission is to blend ancient wisdom with modern insight to help you navigate your life's challenges and embrace your true potential.
             </p>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="rounded-xl p-6 hover:-translate-y-1 transition-all">
-                    <h3 className="text-xl font-bold mb-4"> Front End </h3>
-                    <div className="flex flex-wrap gap-2">
-                        {frontendSkills.map((tech , key) =>(
-                            <span 
-                            key={key}
-                            className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-500/20
-                                hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition
-                            ">
-                                    {tech}
-                            </span>
-                        )
-
-                        )}
-                    </div>
-                </div>
-
-                 <div className="rounded-xl p-6 hover:-translate-y-1 transition-all">
-                    <h3 className="text-xl font-bold mb-4"> Back End </h3>
-                    <div className="flex flex-wrap gap-2">
-                        {backendSkills.map((tech , key) =>(
-                            <span 
-                            key={key}
-                            className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-500/20
-                                hover:shadow-[0_2px_8px_rgba(59,130,2246,0.2)] transition
-                            ">
-                                    {tech}
-                            </span>
-                        )
-
-                        )}
-                    </div>
-                </div>
+            {/* Expertise Tags */}
+            <div className="mb-8 flex flex-wrap gap-3">
+              {[
+                "Vedic Astrology",
+                "Numerology",
+                "Horoscope Reading",
+                "Palmistry",
+                "Career Guidance",
+                "Love & Relationships",
+                "Health Forecast",
+                "Astro Counseling",
+              ].map((skill) => (
+                <span
+                  key={skill}
+                  className="bg-yellow-400/20 text-yellow-200 py-1.5 px-4 rounded-full text-sm font-semibold hover:bg-yellow-400/40 cursor-default select-none transition"
+                >
+                  {skill}
+                </span>
+              ))}
             </div>
+
+            {/* Milestones */}
+            <div className="mb-8">
+              <h3 className="text-2xl font-bold mb-4">Milestones & Certifications</h3>
+              <ul className="list-disc list-inside space-y-2 text-yellow-200">
+                <li>Certified Astrologer - International Academy of Astrology (2005)</li>
+                <li>Published author of "Stars & You" - A Guide to Self-Discovery (2012)</li>
+                <li>Featured Expert in "Cosmic Life Magazine" (2018)</li>
+                <li>Over 5,000 personal consultations delivered worldwide</li>
+              </ul>
+            </div>
+
+            {/* Inspiring Quote */}
+            <blockquote className="border-l-4 border-yellow-300 pl-4 italic text-yellow-200 mb-8 drop-shadow-md">
+              "The stars incline; they do not bind." – William Shakespeare
+            </blockquote>
+
+            {/* Call-to-action */}
+            <a
+              href="#book"
+              className="inline-block bg-yellow-400 text-orange-900 font-semibold py-3 px-8 rounded shadow-md hover:bg-yellow-500 hover:shadow-lg transition"
+            >
+              Book a Consultation
+            </a>
+          </div>
         </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
-                        <div className="p-6 rounded-xl border-white/10 border hover:-translate-y-1 transition-all">
-                            <h3 className="text-xl font-bold mb-4">🎓 Education </h3>
-                            <ul className="list-disc list-inside text-grey-300 space-y-2">
-                                <li>
-                                    <strong>M.S. in Information Systems</strong> - Northwest Missouri State University (2024 - 2025)
-                                </li>
-                                <li>Relevant Course Work : Database Design and Implementation , Developing Object-Oriented Systems with Java ,
-Business Intelligence and Analytics , Project Management in Business and Technology , Cybersecurity and Information
-Security Management.
-</li>
-                            </ul>
-                        </div>
-
-        
-                        <div className="p-6 rounded-xl border-white/10 border hover:-translate-y-1 transition-all">
-                            <h3 className="text-xl font-bold mb-4">💼  Work Experience </h3>
-                            <div className="space-y-4 text-grey-300">
-                                <div>
-                                    <h4 className="font-semibold">Software Engineer at Capgemini (2021 - 2024)</h4>
-                                    <p> Led front-end development for a high-traffic banking portal used by over 1 million users, delivering a 25% 
-                                        faster and 30% more responsive interface using ReactJS and JavaScript. </p>
-                                </div>
-                            </div>
-
-                             <div className="space-y-4 text-grey-300">
-                                <div>
-                                    <h4 className="font-semibold">Research Intern at The Dexterity Global (May 2020 - June 2020)</h4>
-                                    <p>To be added </p>
-                                </div>
-                            </div>
-                        </div>
-        </div>
-
-        </div>
-
-        </RevealOnScroll>
+      </RevealOnScroll>
     </section>
-}
+  );
+};

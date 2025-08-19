@@ -3,7 +3,7 @@ import { useEffect, useState } from "react"
 export const LoadingScreen = ({onComplete}) => {
 
     const [text, setText] = useState("");
-    const fullText = "Hey this is Nikhil Raj Gazibanda.\nWelcome to my website!";
+    const fullText = "Discover what the universe has in store for you.";
 
     useEffect(()=>
     {
@@ -17,9 +17,9 @@ export const LoadingScreen = ({onComplete}) => {
 
                 setTimeout(()=>{
                     onComplete();
-                },1000);
+                },500);
             }
-        }, 100);
+        }, 50);
 
 
         return () => {
@@ -28,15 +28,19 @@ export const LoadingScreen = ({onComplete}) => {
     },[onComplete]);
 
 
-    return <div className="fixed inset-0 z-50 bg-black text-white-100 flex flex-col items-center justify-center">
+    return <div className="fixed inset-0 z-50 bg-orange text-red-100 flex flex-col items-center justify-center">
         <div className="mb-4 text-4xl font-mono font-bold whitespace-pre-wrap text-center">
-            {text} <span className="animate-blink ml-1"> |</span>
+            {text} 
+            {/* <span className="animate-blink ml-1"> |</span> */}
 
         </div>
 
-        <div className="w-[200px] h-[2px] bg-gray-800 rounded relative overflow-hidden">
-            <div className="w-[40%] h-full bg-blue-500 shadow-[0_0_15_#3b82f6] animate-loading-bar"></div>
+        <div className="flex flex-col items-center gap-2">
+  <div className="text-2xl">🕉️</div> 
+  <div className="w-[200px] h-[4px] bg-gradient-to-r from-yellow-200 via-orange-400 to-red-500 rounded-full relative overflow-hidden shadow-inner">
+    <div className="w-[40%] h-full bg-yellow-300 shadow-[0_0_20px_#facc15] animate-loading-bar"></div>
+  </div>
+</div>
 
-        </div>
     </div>
 }
